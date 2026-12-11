@@ -1,12 +1,12 @@
 ﻿<h1 align="center" style="font-size: 3em; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;">
-  Asuran Dev 💻
+  R2v 💻
 </h1>
 
 <p align='center' style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;">© 2023 / 2024 / 2025 / 2026</p>
 
 <p align='center' style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;">
   <strong>Project Developers / Founders:</strong><br>
-  Ades, @Asuran
+  @R2v
 </p>
 
 <div align="center">
